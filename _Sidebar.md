@@ -2,7 +2,7 @@
 
 
 ### :pushpin: Rules
-* [General rules](https://github.com/codestates-seb/seb39_pre_047/wiki/General-rules)
+* [General rules](https://github.com/SEB39-Team/SEB39_Pre_Back/wiki/General-rules)
 * [Commit convention](https://github.com/codestates-seb/seb39_pre_047/wiki/Commit-convention)
 
 
