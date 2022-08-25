@@ -1,4 +1,4 @@
-### :rocket: [HOME](https://github.com/codestates-seb/seb39_pre_047/wiki)
+### :rocket: [HOME](https://github.com/SEB39-Team/SEB39_Pre_Back/wiki)
 
 
 ### :pushpin: Rules
